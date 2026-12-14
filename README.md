@@ -1,5 +1,5 @@
 # AAESOptimisationExamples
-Audio examples for the paper "Closed-Loop Differentiable Optimisation for Active Acoustics".
+Audio examples for the paper "Closed-Loop Differentiable Optimisation for Active Acoustics" (https://ieeexplore.ieee.org/abstract/document/11798017).
 Please view this on [GitHub pages](https://iosr-surrey.github.io/AAESOptimisationExamples/).
 # Task 1: Colouration Reduction (open- vs closed-loop)
 Power spectrograms from one test position in the Room 1 16 × 16 AAES comparing the unequalised condition (a) to the open- (b) and closed-loop (c) results.
